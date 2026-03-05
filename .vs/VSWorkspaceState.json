@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\Blog",
+    "\\backend\\Blog\\Controllers",
+    "\\backend\\Blog\\Controllers\\Api",
+    "\\backend\\Blog\\Properties"
+  ],
+  "SelectedNode": "\\backend\\Blog\\Controllers\\Api\\PostController.cs",
+  "PreviewInSolutionExplorer": false
+}
